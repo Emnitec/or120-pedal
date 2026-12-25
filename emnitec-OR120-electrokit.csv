@@ -1,0 +1,38 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Exclude from Simulation,Exclude from Position Files,Footprint,Datasheet,Electrokit_ArtNr,Electrokit_Beskrivning,Electrokit_Notering
+"C1,C4",2,100uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,,41019011,Aishi ERE1VM101F11OT (100uF 35V 105C),"Lagervara (299 st), 1.60 kr/st"
+"C2,C5",2,100nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,41003074,Keramisk 100nF 50V Y5V axiell (alt. film),"Lagervara (3387 st), 2.70 kr/st"
+C3,1,10uF,,,,,${EXCLUDE_FROM_POS_FILES},Emnitec:CP_Radial_D5.0mm_P2.00mm,,40520003,Elektrolytkondensator 10uF 25V 105C ø5x11mm,"Lagervara (4403 st), 0.65 kr/st"
+"C101,C301",2,47uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:CP_Radial_D5.0mm_P2.50mm,,40520006,Elektrolytkondensator 47uF 25V 105C ø5x11mm,"Lagervara (997 st), 0.70 kr/st"
+"C102,C302,C401",3,68nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,,R82 68nF 100V 5% 5mm (Kemet) - finns på Electrokit,Kolla exakt art.nr på electrokit.com/kondensatorer
+"C201,C404",2,2n2,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,41037901,Keramisk 2.2nF (obs: 6kV Y5P) - sök PET/MKT 2.2nF,Byt till lågspännings film/keramisk om önskas
+C202,1,22nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,40510032,Filmkondensator 22nF 100V mylar (PC05-22nF),Rea 0.25 kr/st
+C203,1,1n5,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,40502083,SMD 0805 X7R 1.5nF (THT saknades i snabbkoll),Alternativt Banzai/Musikding för THT film
+C204,1,10nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,,Filmkondensator (PET) MKT 10nF 400V 10mm 10%,Finns hos Electrokit (poly-10nf-400v-5mm)
+"C205,C406",2,330pF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,,40503035,SMD 1206 NP0 330pF (THT saknades i snabbkoll),Alternativt Banzai/Musikding för THT keramisk
+"C402,C403",2,4n7,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,,Filmkondensator (PET) 4.7nF 100V (PC13-4.7nF),Finns i samma serie som PC13-47nF
+C405,1,1nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,,Filmkondensator (PP) FKP2 1nF 100V 2.5% 5mm,Finns hos Electrokit (fkp2-poly-1000pf-100v-2.55mm)
+C501,1,1uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,41013130,Filmkondensator (PP) 1uF 450V 10% 15mm (Panasonic),"Lagervara (52 st), 6.80 kr/st (obs: 15mm raster)"
+"D1,D3,D4",3,1N5817,,,,,${EXCLUDE_FROM_POS_FILES},Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,http://www.vishay.com/docs/88525/1n5817.pdf,40315817,1N5817 DO-41 20V 1A (LGE),"Lagervara (195 st), 1.25 kr/st"
+D2,1,1N4740A,,,,,${EXCLUDE_FROM_POS_FILES},Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,https://www.vishay.com/docs/85816/1n4728a.pdf,,1N4740A 10V 1W zener (ej i snabbkoll),Kolla zener 10V på Electrokit
+D5,1,LED_Small,,,,,${EXCLUDE_FROM_POS_FILES},LED_THT:LED_D3.0mm,,40307000,LED 3mm röd diffus 1300mcd 40° (JSL-303URD-U),"Lagervara, 0.25 kr/st"
+J1,1,Barrel_Jack_Switch,,,,,${EXCLUDE_FROM_POS_FILES},Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,
+J2,1,SIG_IN,,,,,${EXCLUDE_FROM_POS_FILES},Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm,,,,
+J3,1,SIG_OUT,,,,,${EXCLUDE_FROM_POS_FILES},Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm,,,,
+"Q1,Q2",2,J201,,,,,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_THT:TO-92_Inline,,41013333,MMBFJ201 SOT-23-3 (SMD - kräver adapter till TO-92),"Lagervara (310 st), 3.90 kr/st. THT J201 saknas"
+Q3,1,2N5457,,,,,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_THT:TO-92_Inline,,40322457,2N5457 TO-92 (UTGÅTT hos Electrokit),Använd MMBFJ201 + adapter eller köp från Banzai/Musikding
+R1,1,100R,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,40811210,Motstånd metallfilm 0.6W 1% 100ohm (100R),1.00 kr/st (alt. 0.125W: 41015981)
+"R2,R103,R301",3,4k7,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,Motstånd metallfilm 0.6W 1% 4.7kohm (4k7),Kolla 40811347 i Electrokit-katalogen
+"R101,R501",2,1M,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,41017812,Motstånd 0.6W 1% 1Mohm (100-pack),"Lagervara (14 frp), 35 kr/frp"
+R102,1,68k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,Motstånd metallfilm 0.6W 1% 68kohm (68k),Finns hos Electrokit (motstand-metallfilm-0.6w-168kohm-68k)
+"R104,R302",2,2k2,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,Motstånd metallfilm 0.6W 1% 2.2kohm (2k2),Sök 2k2 metallfilm 0.6W på Electrokit
+"R201,R203,R503",3,100k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,40811510,Motstånd metallfilm 0.6W 1% 100kohm (100k),1.00 kr/st (alt. 0.125W: 41015998)
+R202,1,22k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,Motstånd metallfilm 0.6W 1% 22kohm (22k),Sök 22k metallfilm 0.6W på Electrokit
+"R401,R402,R403,R404,R405,R406",6,4M7,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,Motstånd metallfilm 0.6W 1% 4.7Mohm (4M7),Sök 4M7 på Electrokit
+R502,1,10k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,40810410,Motstånd kolfilm 0.25W 10kohm (10k),1.00 kr/st (alt. 0.125W: 41015987)
+"RV101,RV301",2,20k,,,,,${EXCLUDE_FROM_POS_FILES},Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,,40900267,Trimpot 3296W 20kohm 25 varv (3296W-203),"Lagervara (155 st), 6.50 kr/st"
+"RV201,RV202,RV203",3,A1M,,,,,${EXCLUDE_FROM_POS_FILES},Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical,,40910073,Potentiometer 1 Mohm log PCB (alt. 40910053 lödöron),Från 4.05 kr/st
+RV501,1,A100k,,,,,${EXCLUDE_FROM_POS_FILES},Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical,,40910050,Potentiometer 100kohm log (A100K),"Lagervara (19 st), 12 kr/st"
+SW401,1,1P6T_FAC,,,,,${EXCLUDE_FROM_POS_FILES},,,41002011,"Vridomkopplare 2-pol 6 lägen (Lorlin CK1030, panel)","Lagervara (48 st), 38 kr/st (break-before-make)"
+TP101,1,TP_Q1_DRAIN,,,,,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Pad_D1.5mm,,,,
+TP301,1,TP_Q2_DRAIN,,,,,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Pad_D1.5mm,,,,
+U1,1,ICL7660SCBAZ,,,,,${EXCLUDE_FROM_POS_FILES},Package_DIP:DIP-8_W7.62mm_Socket_LongPads,https://www.analog.com/media/en/technical-documentation/data-sheets/lt1044.pdf,41037250,ICL7660S SO-8 (Renesas ICL7660SCBAZ) + adapter 41033165,"Lagervara (16 st), 27 kr/st (Adapter ej i lager förrän 2027-01-01)"
