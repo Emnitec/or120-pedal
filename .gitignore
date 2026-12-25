@@ -1,0 +1,16 @@
+# KiCad temporära filer och backuper
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*.lck
+*.tmp
+fp-info-cache
+
+# Gerber / produktionsfiler (om du vill hålla dem borta från repot)
+gerber/
+*.gbr
+*.drl
+*.zip
