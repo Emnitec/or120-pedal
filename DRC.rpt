@@ -1,0 +1,273 @@
+** Drc report for emnitec-OR120.kicad_pcb **
+** Created on 2026-12-25T19:10:38 **
+** Report includes: Errors, Warnings **
+
+** Found 21 DRC violations **
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(66.7300 mm, 108.5000 mm): PTH pad 1 [+18V] of Q3
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(66.7300 mm, 108.5000 mm): PTH pad 1 [+18V] of Q3
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(69.2700 mm, 108.5000 mm): PTH pad 3 [/05_FAC_Switch/FAC_OUT] of Q3
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(69.2700 mm, 108.5000 mm): PTH pad 3 [/05_FAC_Switch/FAC_OUT] of Q3
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+    @(94.0000 mm, 102.5000 mm): PTH pad 1 [Net-(Q2-D)] of Q2
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+    @(94.0000 mm, 99.9600 mm): PTH pad 3 [/03_Tonestack/GAIN_OUT] of Q2
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+    @(94.0000 mm, 102.5000 mm): PTH pad 1 [Net-(Q2-D)] of Q2
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+    @(94.0000 mm, 99.9600 mm): PTH pad 3 [/03_Tonestack/GAIN_OUT] of Q2
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+    @(114.5100 mm, 108.1060 mm): PTH pad 1 [Net-(Q1-D)] of Q1
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+    @(117.0500 mm, 108.1060 mm): PTH pad 3 [Net-(Q1-G)] of Q1
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+    @(114.5100 mm, 108.1060 mm): PTH pad 1 [Net-(Q1-D)] of Q1
+[clearance]: Clearance violation (board minimum clearance 0.2500 mm; actual 0.2200 mm)
+    Local override; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+    @(117.0500 mm, 108.1060 mm): PTH pad 3 [Net-(Q1-G)] of Q1
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(114.5100 mm, 108.1060 mm): PTH pad 1 [Net-(Q1-D)] of Q1
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(117.0500 mm, 108.1060 mm): PTH pad 3 [Net-(Q1-G)] of Q1
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(94.0000 mm, 102.5000 mm): PTH pad 1 [Net-(Q2-D)] of Q2
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(94.0000 mm, 99.9600 mm): PTH pad 3 [/03_Tonestack/GAIN_OUT] of Q2
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(66.7300 mm, 108.5000 mm): PTH pad 1 [+18V] of Q3
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[annular_width]: Annular width (board setup constraints min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints; error
+    @(69.2700 mm, 108.5000 mm): PTH pad 3 [/05_FAC_Switch/FAC_OUT] of Q3
+
+** Found 45 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(90.5000 mm, 93.0000 mm): PTH pad 2 [/04_Drive_Stage/Q2_OUT] of C302
+    @(127.0000 mm, 82.0000 mm): Track [/04_Drive_Stage/Q2_OUT] on F.Cu, length 3.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5000 mm, 82.0000 mm): Track [/04_Drive_Stage/Q2_OUT] on F.Cu, length 3.5000 mm
+    @(130.5000 mm, 74.5000 mm): Track [/04_Drive_Stage/Q2_OUT] on F.Cu, length 3.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.9200 mm, 82.5000 mm): Track [+18V] on F.Cu, length 24.5800 mm
+    @(66.7300 mm, 108.5000 mm): PTH pad 1 [+18V] of Q3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(66.7300 mm, 108.5000 mm): PTH pad 1 [+18V] of Q3
+    @(88.9200 mm, 110.5000 mm): PTH pad 1 [+18V] of R301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.9200 mm, 110.5000 mm): PTH pad 1 [+18V] of R301
+    @(125.9200 mm, 104.0000 mm): PTH pad 1 [+18V] of R103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0000 mm, 100.5000 mm): PTH pad 1 [Net-(C501-Pad2)] of R503
+    @(61.0000 mm, 105.0000 mm): PTH pad 2 [Net-(C501-Pad2)] of C501
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.7000 mm, 54.1020 mm): PTH pad 3 [Net-(C501-Pad2)] of RV501
+    @(60.0000 mm, 100.5000 mm): PTH pad 1 [Net-(C501-Pad2)] of R503
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.0500 mm, 100.1010 mm): PTH pad 2 [Net-(Q1-D)] of RV101
+    @(109.5100 mm, 100.1010 mm): PTH pad 3 [Net-(Q1-D)] of RV101
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5100 mm, 108.1060 mm): PTH pad 1 [Net-(Q1-D)] of Q1
+    @(121.5500 mm, 109.0000 mm): PTH pad 1 [Net-(Q1-D)] of C102
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5100 mm, 108.1060 mm): PTH pad 1 [Net-(Q1-D)] of Q1
+    @(112.0500 mm, 100.1010 mm): PTH pad 2 [Net-(Q1-D)] of RV101
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.5500 mm, 93.1060 mm): Pad 1 [Net-(Q1-D)] of TP101 on F.Cu
+    @(112.0500 mm, 100.1010 mm): PTH pad 2 [Net-(Q1-D)] of RV101
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+    @(125.9200 mm, 109.0000 mm): PTH pad 1 [Net-(Q1-S)] of R104
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.8449 mm, 97.5000 mm): PTH pad 1 [Net-(Q1-S)] of C101
+    @(115.7800 mm, 108.1060 mm): PTH pad 2 [Net-(Q1-S)] of Q1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.0500 mm, 108.1060 mm): PTH pad 3 [Net-(Q1-G)] of Q1
+    @(136.0800 mm, 99.0000 mm): PTH pad 2 [Net-(Q1-G)] of R102
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.5000 mm, 65.0000 mm): PTH pad 2 [Net-(C202-Pad2)] of C202
+    @(60.1520 mm, 54.1020 mm): PTH pad 1 [Net-(C202-Pad2)] of RV201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.0000 mm, 69.3400 mm): PTH pad 1 [Net-(C202-Pad2)] of R202
+    @(98.5000 mm, 65.0000 mm): PTH pad 2 [Net-(C202-Pad2)] of C202
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.3520 mm, 54.1020 mm): PTH pad 2 [Net-(C201-Pad2)] of RV201
+    @(94.0000 mm, 65.0000 mm): PTH pad 2 [Net-(C201-Pad2)] of C201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0000 mm, 65.0000 mm): PTH pad 2 [Net-(C201-Pad2)] of C201
+    @(107.0000 mm, 79.4200 mm): PTH pad 1 [Net-(C201-Pad2)] of R203
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.5000 mm, 60.0000 mm): PTH pad 1 [Net-(C201-Pad2)] of C202
+    @(94.0000 mm, 65.0000 mm): PTH pad 2 [Net-(C201-Pad2)] of C201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0000 mm, 60.0000 mm): PTH pad 1 [Net-(C201-Pad1)] of C201
+    @(68.5520 mm, 54.1020 mm): PTH pad 3 [Net-(C201-Pad1)] of RV201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.5000 mm, 69.2600 mm): PTH pad 2 [Net-(C201-Pad1)] of R201
+    @(94.0000 mm, 60.0000 mm): PTH pad 1 [Net-(C201-Pad1)] of C201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 65.0000 mm): PTH pad 1 [Net-(C205-Pad1)] of C205
+    @(77.4013 mm, 54.1020 mm): PTH pad 2 [Net-(C205-Pad1)] of RV202
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 69.2600 mm): PTH pad 2 [Net-(C205-Pad1)] of R203
+    @(107.0000 mm, 65.0000 mm): PTH pad 1 [Net-(C205-Pad1)] of C205
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.0000 mm, 63.4200 mm): Track [Net-(D3-K)] on F.Cu, length 2.8284 mm
+    @(65.3040 mm, 63.3860 mm): Track [Net-(D3-K)] on F.Cu, length 5.2269 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.0000 mm, 97.4200 mm): PTH pad 3 [Net-(Q2-D)] of RV301
+    @(85.0000 mm, 99.9600 mm): PTH pad 2 [Net-(Q2-D)] of RV301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.0000 mm, 99.9600 mm): PTH pad 2 [Net-(Q2-D)] of RV301
+    @(85.0000 mm, 109.0000 mm): Pad 1 [Net-(Q2-D)] of TP301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.0000 mm, 99.9600 mm): PTH pad 2 [Net-(Q2-D)] of RV301
+    @(94.0000 mm, 102.5000 mm): PTH pad 1 [Net-(Q2-D)] of Q2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0000 mm, 102.5000 mm): PTH pad 1 [Net-(Q2-D)] of Q2
+    @(95.5000 mm, 93.0000 mm): PTH pad 1 [Net-(Q2-D)] of C302
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+    @(88.9200 mm, 107.0000 mm): PTH pad 1 [Net-(Q2-S)] of R302
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.7949 mm, 99.0000 mm): PTH pad 1 [Net-(Q2-S)] of C301
+    @(94.0000 mm, 101.2300 mm): PTH pad 2 [Net-(Q2-S)] of Q2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(90.4507 mm, 54.1020 mm): PTH pad 2 [/03_Tonestack/GAIN_OUT] of RV203
+    @(94.0000 mm, 99.9600 mm): PTH pad 3 [/03_Tonestack/GAIN_OUT] of Q2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.9200 mm, 94.0000 mm): PTH pad 1 [/02_Input_Stage/SIG_IN] of R101
+    @(125.9200 mm, 99.0000 mm): PTH pad 1 [/02_Input_Stage/SIG_IN] of R102
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.9200 mm, 99.0000 mm): PTH pad 1 [/02_Input_Stage/SIG_IN] of R102
+    @(146.5000 mm, 105.5000 mm): PTH pad 1 [/02_Input_Stage/SIG_IN] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.5000 mm, 79.4200 mm): PTH pad 1 [/02_Input_Stage/Q1_OUT] of R201
+    @(121.5500 mm, 104.0000 mm): PTH pad 2 [/02_Input_Stage/Q1_OUT] of C102
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 65.0000 mm): PTH pad 1 [/02_Input_Stage/Q1_OUT] of C203
+    @(96.5000 mm, 79.4200 mm): PTH pad 1 [/02_Input_Stage/Q1_OUT] of R201
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.6013 mm, 54.1020 mm): PTH pad 3 [Net-(C203-Pad2)] of RV202
+    @(111.0000 mm, 60.0000 mm): PTH pad 2 [Net-(C203-Pad2)] of C203
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5900 mm, 100.1010 mm): PTH pad 1 [Net-(R103-Pad2)] of RV101
+    @(136.0800 mm, 104.0000 mm): PTH pad 2 [Net-(R103-Pad2)] of R103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.2013 mm, 54.1020 mm): PTH pad 1 [Net-(C204-Pad1)] of RV202
+    @(102.5000 mm, 60.0000 mm): PTH pad 1 [Net-(C204-Pad1)] of C204
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.0000 mm, 105.5000 mm): PTH pad 1 [/06_Output_Buffer/SIG_OUT] of J3
+    @(103.5000 mm, 54.1020 mm): PTH pad 2 [/06_Output_Buffer/SIG_OUT] of RV501
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.0000 mm, 110.0000 mm): PTH pad 1 [Net-(Q3-S)] of C501
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.0000 mm, 108.5000 mm): PTH pad 2 [Net-(Q3-S)] of Q3
+    @(64.0000 mm, 100.5000 mm): PTH pad 1 [Net-(Q3-S)] of R502
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.0000 mm, 100.5000 mm): PTH pad 1 [/05_FAC_Switch/FAC_OUT] of R501
+    @(69.2700 mm, 108.5000 mm): PTH pad 3 [/05_FAC_Switch/FAC_OUT] of Q3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.6800 mm, 53.9800 mm): PTH pad 7 [/05_FAC_Switch/FAC_OUT] of SW401
+    @(68.0000 mm, 100.5000 mm): PTH pad 1 [/05_FAC_Switch/FAC_OUT] of R501
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.0000 mm, 102.5000 mm): PTH pad 1 [Net-(R301-Pad2)] of RV301
+    @(99.0800 mm, 110.5000 mm): PTH pad 2 [Net-(R301-Pad2)] of R301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.6507 mm, 54.1020 mm): PTH pad 3 [Net-(C205-Pad2)] of RV203
+    @(107.0000 mm, 60.0000 mm): PTH pad 2 [Net-(C205-Pad2)] of C205
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

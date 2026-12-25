@@ -1165,7 +1165,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"
 			(at 124.46 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1250,7 +1250,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"
 			(at 193.04 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -1392,7 +1392,7 @@
 		(dnp no)
 		(uuid "3f948339-192d-4b90-81f0-cb2c6b3729f5")
 		(property "Reference" "C205"
-			(at 175.26 127 0)
+			(at 178.816 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1411,7 +1411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
 			(at 175.26 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -1728,7 +1728,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"
 			(at 124.46 134.62 0)
 			(hide yes)
 			(show_name no)

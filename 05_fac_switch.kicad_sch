@@ -2095,7 +2095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
 			(at 114.3 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2418,7 +2418,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Emnitec:SolderWire-0.25sqmm_1x07_P4.2mm_D0.65mm_OD1.7mm"
 			(at 195.58 106.68 0)
 			(hide yes)
 			(show_name no)
